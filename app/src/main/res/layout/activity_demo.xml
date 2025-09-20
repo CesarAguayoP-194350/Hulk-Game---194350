@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:fontFamily="@font/urbandefender">
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <!-- Título de la app -->
+        <TextView
+            android:id="@+id/titleApp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbandefender"
+            android:text="Hulk 2003"
+            android:textColor="#4CAF50"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="16dp"/>
+
+        <!-- Historia -->
+        <TextView
+            android:id="@+id/textHistoria"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbandefender"
+            android:text="Historia del juego: En Hulk 2003 encarnas a Bruce Banner/Hulk..."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:padding="8dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#4CAF50"
+            android:layout_marginVertical="8dp"/>
+
+        <!-- Personajes -->
+        <TextView
+            android:id="@+id/textPersonajes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbandefender"
+            android:text="Personajes: Hulk, Bruce Banner, Abominación..."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:padding="8dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#4CAF50"
+            android:layout_marginVertical="8dp"/>
+
+        <!-- Galería Horizontal -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Galería"
+            android:fontFamily="@font/urbandefender"
+            android:textColor="#4CAF50"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp"/>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:paddingBottom="16dp">
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:layout_width="160dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/hulk_1"
+                    android:scaleType="centerCrop"
+                    android:layout_marginEnd="8dp"/>
+
+                <ImageView
+                    android:layout_width="160dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/hulk_2"
+                    android:scaleType="centerCrop"
+                    android:layout_marginEnd="8dp"/>
+
+                <ImageView
+                    android:layout_width="160dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/hulk_3"
+                    android:scaleType="centerCrop"
+                    android:layout_marginEnd="8dp"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#4CAF50"
+            android:layout_marginVertical="8dp"/>
+
+        <!-- Curiosidades -->
+        <TextView
+            android:id="@+id/textCuriosidades"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbandefender"
+            android:text="Curiosidades: Este juego fue lanzado en 2003..."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:padding="8dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#4CAF50"
+            android:layout_marginVertical="8dp"/>
+
+        <!-- Controles -->
+        <TextView
+            android:id="@+id/textControles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbandefender"
+            android:text="Controles: Mover con WASD, Golpear con clic izquierdo..."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:padding="8dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#4CAF50"
+            android:layout_marginVertical="8dp"/>
+
+        <!-- Trailers -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbandefender"
+            android:text="Trailers"
+            android:textColor="#4CAF50"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp"/>
+
+        <WebView
+            android:id="@+id/webviewTrailer"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
